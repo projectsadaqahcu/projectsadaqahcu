@@ -98,3 +98,19 @@ body {
 .subfolder a {
     font-size: 15px;
 }
+
+#mc_embed_signup {
+    clear: left; 
+    font-size: 14px; 
+    width: 600px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+#mc_embed_signup_scroll {
+    color:#1a6b72;
+}
+
+#mc_embed_signup input[type="submit"].button {
+    background-color: #1a6b72;
+}
