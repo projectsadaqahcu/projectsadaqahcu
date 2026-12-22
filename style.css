@@ -209,6 +209,7 @@ body {
 
 .contact-content p {
     text-align: center;
+    margin-bottom: 0;
 }
 
 .contact-content .row {
@@ -220,7 +221,7 @@ body {
 }
 
 .contact-content .box h2 {
-    text-align: center;
+    text-align: left;
     color: goldenrod;
     font-family: 'PT Serif', serif;
     margin-top: 0;
@@ -232,5 +233,4 @@ body {
     font-family: 'PT Serif', serif;
     margin-top: 0;
     margin: 10px;
-    margin-left: 20px;
 }
