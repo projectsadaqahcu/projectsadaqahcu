@@ -1,7 +1,8 @@
 Notes:
-    Interactive volunteer sign-up (fridays (starting next year); input name and email)
+    Interactive volunteer sign-up (fridays (starting next year); input name, phone, and email)
         Make it so fridays disappear when filled in
         Option for people to publicly sponsor a passed loved on for a friday (banner on website or docs that can be used for 
         instagram post)
+
+    Done:
     Newsletter: make it so name and email are used for automatic addition to newsletter group
-    Form for volunteer sign up (name, phone number, and email)

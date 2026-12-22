@@ -138,3 +138,63 @@ body {
   margin: 0;
   color: white;
 }
+
+.donate-content h1 {
+    text-align: center;
+    color: goldenrod;
+    font-family: 'PT Serif', serif;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.donate-content .row {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-family: 'PT Serif', serif;
+}
+
+.donate-content .row .box {
+    text-align: center;
+    background-color: #1a6b72;
+    border-radius: 12px;
+    width: 300px;
+}
+
+.donate-content .row .box h2 {
+    color: goldenrod;
+}
+
+.donate-content .row .box p {
+    color: white;
+}
+
+.donate-content .donate-button {
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    background-color: goldenrod;
+    margin-top: 50px;
+    width: 250px;
+    border-radius: 12px;
+}
+
+.donate-content .donate-button a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 16px;
+    font-size: 30px;
+}
+
+.donate-content .donate-button a:hover {
+    color: black;
+}
+
+.qr-code {
+    display: flex;
+    justify-self: center;
+    width: 200px;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
