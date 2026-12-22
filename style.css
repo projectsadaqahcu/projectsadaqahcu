@@ -198,3 +198,39 @@ body {
     margin-top: 0;
     margin-bottom: 20px;
 }
+
+.contact-content h1 {
+    text-align: center;
+    color: goldenrod;
+    font-family: 'PT Serif', serif;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.contact-content p {
+    text-align: center;
+}
+
+.contact-content .row {
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.contact-content .box h2 {
+    text-align: center;
+    color: goldenrod;
+    font-family: 'PT Serif', serif;
+    margin-top: 0;
+}
+
+.contact-content .box li {
+    text-align: left;
+    color: black;
+    font-family: 'PT Serif', serif;
+    margin-top: 0;
+    margin: 10px;
+    margin-left: 20px;
+}
